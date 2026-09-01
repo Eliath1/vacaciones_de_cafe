@@ -1,0 +1,36 @@
+project:
+  name: Vacaciones de Café
+  slug: vacacionesdecafe
+  language: es
+  base_path: website
+
+paths:
+  architecture: website
+  content: website/lib
+  srd: operating-system
+  localhost: website
+  handoff: _local
+
+stack:
+  target: nextjs-app-router
+  local_dev: next-dev
+  production_host: Netlify
+
+rules:
+  primary_cta_label: Cotizar
+  no_public_checkout: true
+  buyer_language: true
+  spanish_first: true
+  quotes_non_binding: true
+  keep_slugs: true
+
+nav_slugs:
+  - /
+  - /promociones-paquetes-disney
+  - /cruceros
+  - /disney-and-parques
+  - /hoteles
+  - /paquetes-y-tours
+  - /se-agente-de-viajes
+  - /politica-de-privacidad
+  - /terminos-y-condiciones

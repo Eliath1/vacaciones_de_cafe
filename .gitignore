@@ -1,0 +1,26 @@
+# Git: website only
+# Local operating system (agents, orchestrator, snapshots, plans)
+.cursor/
+operating-system/
+_local/
+PLAN.md
+*.plan.md
+AGENTS.md
+
+# Secrets and env
+.env
+.env.*
+!.env.example
+
+# Dependencies and builds
+node_modules/
+website/node_modules/
+website/.next/
+website/out/
+.netlify/
+.vercel/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log

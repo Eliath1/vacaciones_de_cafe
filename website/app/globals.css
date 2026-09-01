@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  --navy: #253b56;
+  --navy-mid: #375881;
+  --gold: #a87b05;
+  --muted: #56585e;
+  --hero-muted: #f1f1f1;
+  --surface: #f0f0f0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-navy-mid: var(--navy-mid);
+  --color-gold: var(--gold);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-lato), "Lato", sans-serif;
+  --font-serif: var(--font-serif), "Libre Baskerville", serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.font-serif {
+  font-family: var(--font-serif), "Libre Baskerville", serif;
+}
